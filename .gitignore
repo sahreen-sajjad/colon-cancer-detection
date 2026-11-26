@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+results/
+ray_results/
+data/*
+!data/.gitkeep
+*.pt
